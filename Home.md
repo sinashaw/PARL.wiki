@@ -1,4 +1,4 @@
-# Welcome to the PARL wiki!  
+#强化学习7日打卡营踩坑
    
 百度的强化学习7日打卡营从预备知识到强化学习知识内容非常完备  
 https://aistudio.baidu.com/aistudio/education/group/info/1335  
