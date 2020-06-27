@@ -12,10 +12,13 @@ https://aistudio.baidu.com/aistudio/education/group/info/1335
 ![收敛速度很快](http://tiebapic.baidu.com/forum/w%3D580/sign=0aa2bd7a19f41bd5da53e8fc61db81a0/5c7146540923dd5421f2fd39c609b3de9d824844.jpg)
   
 ## 结果超过8000  
-Steps 620799,Test reward: 0581,275253807133  
-Steps 630191,Test reward: 1917.9482199746649  
-Steps 640014,Test reward: 3661.9988727419245  
-Steps 650830,Test reward: 6877.894606440921  
+Steps 620799,Test reward: 0581,275253807133
+Steps 630191,Test reward: 1917.9482199746649
+Steps 640014,Test reward: 3661.9988727419245
+Steps 650830,Test reward: 6877.894606440921
+Steps 660116,Test reward: 7614.891998143404
+Steps 670056,Test reward: 7652.844726219383
+Steps 680954,Test reward: 8519.002142339617 
 算法没有问题的情况下，剩下的就是调参之路  
 # 算力卡赠送  
 cc3258cf113c4133a01f17c7ac206a26  
