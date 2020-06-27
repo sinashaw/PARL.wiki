@@ -9,8 +9,12 @@ https://aistudio.baidu.com/aistudio/education/group/info/1335
 !pip install paddlepaddle-gpu==1.6.3.post107 -i https://mirror.baidu.com/pypi/simple  
 而第五节作业需要用1.6.3.post97  
 第五节作业log回顾  
-![收敛速度很快](http://tiebapic.baidu.com/forum/w%3D580/sign=0aa2bd7a19f41bd5da53e8fc61db81a0/5c7146540923dd5421f2fd39c609b3de9d824844.jpg)
-  
+## 收敛速度很快
+Steps 992,Test reward: -5355.125124822194  
+Steps 10491,Test reward: -2989.0387718117213  
+Steps 20044,Test reward: -921.6592342042431  
+
+
 ## 结果超过8000  
 Steps 620799,Test reward: 0581,275253807133
 Steps 630191,Test reward: 1917.9482199746649
